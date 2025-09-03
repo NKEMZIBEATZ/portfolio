@@ -1,0 +1,359 @@
+/* Browser reset */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Custom properties */
+:root {
+    --blue: hsl(210, 30%, 10%);
+    --grey: hsl(120, 3%, 30%);
+    --purple: hsl(270, 75%, 61%);
+    --hover-color: hsl(30, 100%, 50%);
+    --backgroud: hsl(200, 30%, 12%);
+    --pink: hsl(320, 70%, 50%);
+    --shadow: hsla(0, 92%, 51%, 0.849);
+    --text: hsl(0, 0%, 70%);
+    --green: hsl(150, 50%, 35%);
+    --text-base: 16px;
+}
+body {
+    /* @media screen and (min-width: 768px) {
+        font-size: 18px;
+} */
+    font-family: "Raleway", sans-serif;
+    font-size: var(--text-base);
+    font-weight: 400;
+     color: var(--text);
+     background-color: var(--backgroud);
+     text-align: center;
+     line-height: 1.5;
+} 
+header {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0.6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+header > nav {
+    display: flex;
+    justify-content: auto;
+    column-gap: 0px;
+}
+header > nav > h1 {
+    color: var(--grey);
+    font-size: 18px;
+    display: flex;
+    padding-right: 25px; 
+}
+header > nav > a{ 
+display: flex;
+justify-content: space-between;
+flex-direction: column;
+text-decoration: none;
+padding-left: 20px;
+color: var(--green);
+}
+.home > .all {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.home > .all >.ho{
+    /* width: 50%; */
+    padding: 1rem;
+    /* font-size: x-large; */
+}
+.home > .all >.ho >h2 {
+color: var(--purple);
+font-family: 'Times New Roman', Times, serif;
+font-size: 30px;
+display: flex;
+flex-direction: column;
+}
+
+.home > .all >.profile {
+width: 50%;
+max-width: 300;
+object-fit:cover;
+border-radius: 10px;
+}
+.D-home{
+    text-align: center;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+}
+.D-home > p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.D-home > .D-home-p {
+    text-align: center;
+    display: flex; 
+    flex-direction: row;
+    gap: 10px;
+    /* justify-content: start; */
+}
+.D-home-p >.home-box{
+     padding: 1rem;
+   border: 1px solid var(--text);   
+   border-radius: 10px;
+   background-color: var(--grey);
+   width: 33.33%;
+}
+.home-box > h3{ 
+    color: var(--pink);
+}
+/* the about page */
+#about >h1{
+    color: var(--green);
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(87, 48, 48);
+    text-align: center;
+}
+#about> p{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+#about > h3{
+    text-align: center;
+    color: rgb(95, 97, 1);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+#about > ul{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+#about >.what{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    gap: 10px;
+    justify-content: center;
+
+}
+.who1{
+    width: 25%;
+    display: flex;
+    border-radius: 10px;
+   border: 1px solid rgb(253, 253, 6); 
+    
+}
+.who2{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 0.8rem;
+    justify-content: center;
+    border: 1px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+}
+/* the projects page */
+#projects >h1{
+    color: var(--green);
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(87, 48, 48);
+    text-align: center;
+}
+#projects> p{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 20px;
+    color: rgb(95, 97, 1);
+    background-color: rgb(11, 2, 92);
+}
+#projects > ul{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.who3{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 0.8rem;
+    justify-content: center;
+    border: 1px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+}
+.who4{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 0.8rem;
+    justify-content: center;
+    border: 1px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+}
+.who5{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 0.8rem;
+    justify-content: center;
+    border: 1px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+}
+.who6{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    padding: 0.8rem;
+    justify-content: center;
+    border: 1px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+}
+#projects>.try{
+    background-color: var(--backgroud);
+    color: var(--text);
+}
+/* contact page */
+#contact >h1{
+    color: var(--green);
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(87, 48, 48);
+    text-align: center;
+}
+#contact > p{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    /* color: rgb(95, 97, 1); */
+}
+#contact > ul{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+#form12{
+    text-align: center;
+    background-image: url(./images/pic\ \(21\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    padding: 10rem;
+    justify-content: center;
+    border: 2px solid rgb(82, 82, 32); 
+    border-radius: 10px;
+    height: -800px;
+    margin-top: -55px;
+}
+body> #ty{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    font-size: 12px;
+    color: rgb(121, 61, 61);
+}
+/* large screan */
+@media screen and (min-width: 1000px) {
+    header> nav{
+        margin-right: 0 auto;
+        width: 100%;
+        text-align: right;
+        font-size: 24px;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    header>nav> h1{
+       font-size: 34px;
+       margin-left: 0 auto;
+       width: 100%;
+       text-align: left;
+    }
+.home  .all .ho{
+    font-size: 30px;
+}
+.home> .all >.ho >h2 {
+font-size: 65px;
+}
+.D-home>p{
+    font-size: 60px;
+}
+.D-home-p{
+    font-size: 40px;
+}
+#about{
+    font-size: 34px;
+}
+#about>h3{
+    font-size: 44px;
+}
+.who2{
+    width: 40%;
+   margin: 0 auto;
+   display: block;
+   border-radius: 700px;
+}
+#projects{
+    font-size: 54px;
+}
+#projects>p{
+font-size: 34px;
+}
+#projects>h1{
+    font-size: 40px;
+}
+.who3{
+    width: 30%;
+   margin: 0 auto;
+   display: block;
+}
+.who4{
+    width: 40%;
+   margin: 0 auto;
+   display: block;
+}
+.who5{
+    width: 50%;
+   margin: 0 auto;
+   display: block;
+   border-radius: 300px;
+}
+.who6{
+    width: 40%;
+   margin: 0 auto;
+   display: block;
+}
+#contact>h1{
+    font-size: 40px;
+}
+#contact>p{
+    font-size: 34px;
+}
+#contact>ul{
+    font-size: 30px;
+}
+#form12{
+    width: 40%;
+    justify-content: center;
+    /* color: rgb(50, 17, 199); */
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+   align-items: center;
+   margin: 0 auto;
+   border-radius: 60px;
+}
+body>#ty{
+    font-size: 34px;
+}
+footer{
+    font-size: 25px;
+}
+}
